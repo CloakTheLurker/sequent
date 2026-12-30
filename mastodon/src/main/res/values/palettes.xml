@@ -544,6 +544,46 @@
 		<item name="colorNeutral900">@color/red_neutral_900</item>
 	</style>
 
+	<style name="ColorPalette.BrownRed">
+		<item name="colorPrimary25">@color/red_primary_25</item>
+		<item name="colorPrimary50">@color/red_primary_50</item>
+		<item name="colorPrimary100">@color/red_primary_100</item>
+		<item name="colorPrimary200">@color/red_primary_200</item>
+		<item name="colorPrimary300">@color/red_primary_300</item>
+		<item name="colorPrimary400">@color/red_primary_400</item>
+		<item name="colorPrimary500">@color/red_primary_500</item>
+		<item name="colorPrimary600">@color/red_primary_600</item>
+		<item name="colorPrimary700">@color/red_primary_700</item>
+		<item name="colorPrimary800">@color/red_primary_800</item>
+		<item name="colorPrimary900">@color/red_primary_900</item>
+
+		<item name="colorGray900">@color/brownish_gray_900</item>
+		<item name="colorGray800">@color/brownish_gray_800</item>
+		<item name="colorGray700">@color/brownish_gray_700</item>
+		<item name="colorGray600">@color/brownish_gray_600</item>
+		<item name="colorGray500">@color/brownish_gray_500</item>
+
+		<item name="colorGray400">@color/brown_gray_400</item>
+		<item name="colorGray300">@color/brown_gray_300</item>
+		<item name="colorGray200">@color/brown_gray_200</item>
+		<item name="colorGray100">@color/brown_gray_100</item>
+		<item name="colorGray50t">@color/brown_gray_50t</item>
+		<item name="colorGray50">@color/brown_gray_50</item>
+		<item name="colorGray25">@color/brown_gray_25</item>
+
+		<item name="colorNeutral25">@color/brown_neutral_10</item>
+		<item name="colorNeutral50">@color/brown_neutral_50</item>
+		<item name="colorNeutral100">@color/brown_neutral_100</item>
+		<item name="colorNeutral200">@color/brown_neutral_200</item>
+		<item name="colorNeutral300">@color/brown_neutral_300</item>
+		<item name="colorNeutral400">@color/brown_neutral_400</item>
+		<item name="colorNeutral500">@color/brown_neutral_500</item>
+		<item name="colorNeutral600">@color/brown_neutral_600</item>
+		<item name="colorNeutral700">@color/brown_neutral_700</item>
+		<item name="colorNeutral800">@color/brown_neutral_800</item>
+		<item name="colorNeutral900">@color/brown_neutral_900</item>
+	</style>
+
 	<style name="ColorPalette.Nord">
 		<item name="colorPrimary25">@color/nord_primary_25</item>
 		<item name="colorPrimary50">@color/nord_primary_50</item>

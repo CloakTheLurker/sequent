@@ -114,7 +114,7 @@ public class AccountLocalPreferences{
 
 	// MOSHIDON:
 	public ColorPreference getCurrentColor(){
-		return color!=null ? color : GlobalUserPreferences.color!=null ? GlobalUserPreferences.color : ColorPreference.PURPLE;
+		return color!=null ? color : GlobalUserPreferences.color!=null ? GlobalUserPreferences.color : ColorPreference.BROWN_RED;
 	}
 
 	// MOSHIDON:
@@ -128,7 +128,8 @@ public class AccountLocalPreferences{
 		RED,
 		YELLOW,
 		NORD,
-		WHITE;
+		WHITE,
+		BROWN_RED;
 
 		public @StringRes int getName() {
 			return switch(this){
@@ -142,6 +143,7 @@ public class AccountLocalPreferences{
 				case YELLOW -> R.string.sk_color_palette_yellow;
 				case NORD -> R.string.mo_color_palette_nord;
 				case WHITE -> R.string.mo_color_palette_black_and_white;
+				case BROWN_RED -> R.string.sk_color_palette_brown_red;
 			};
 		}
 	}
